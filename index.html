@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propuesta Estratégica Premium - Sushimon × Savis Setia</title>
+    <style>
+        :root {
+            --bg-primary: #0b0c10;
+            --bg-secondary: #1f2833;
+            --accent-gold: #cca43b;
+            --accent-nude: #f4ede2;
+            --accent-matcha: #768972;
+            --text-main: #f3f4f6;
+            --text-muted: #95a5a6;
+            --border-color: #2c3e50;
+            --card-bg: #151922;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            padding: 3rem 1.5rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: linear-gradient(145deg, #11141c, #1a202c);
+            border: 1px solid rgba(204, 164, 59, 0.2);
+            border-radius: 20px;
+            padding: 4rem 3rem;
+            margin-bottom: 4rem;
+            position: relative;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 10%;
+            width: 80%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--accent-gold), transparent);
+        }
+
+        .header-grid {
+            display: table;
+            width: 100%;
+        }
+
+        .header-cell {
+            display: table-cell;
+            vertical-align: middle;
+        }
+
+        .header-left {
+            width: 65%;
+        }
+
+        .header-right {
+            width: 35%;
+            text-align: right;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: #fff;
+            line-height: 1.2;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            color: var(--accent-gold);
+            font-size: 1.3rem;
+            font-weight: 400;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .client-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 1.5rem;
+            border-radius: 12px;
+            font-size: 0.95rem;
+        }
+
+        .client-card p {
+            margin-bottom: 0.4rem;
+        }
+
+        .client-card strong {
+            color: var(--accent-gold);
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: #fff;
+            margin-top: 4rem;
+            margin-bottom: 2rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--border-color);
+            position: relative;
+        }
+
+        .section-title::before {
+            content: '';
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 60px;
+            height: 2px;
+            background-color: var(--accent-gold);
+        }
+
+        .grid-layout {
+            display: table;
+            width: 100%;
+            margin-bottom: 2.5rem;
+            border-spacing: 1.5rem 0;
+        }
+
+        .grid-col {
+            display: table-cell;
+            width: 50%;
+            vertical-align: top;
+            background-color: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .full-width-card {
+            background-color: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            border-radius: 16px;
+            padding: 2.5rem;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        h3 {
+            color: var(--accent-gold);
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .badge {
+            background-color: rgba(204, 164, 59, 0.1);
+            color: var(--accent-gold);
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        ul {
+            list-style-type: none;
+            margin-left: 0;
+            padding-left: 0;
+        }
+
+        li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.8rem;
+            color: #d1d5db;
+        }
+
+        li::before {
+            content: "•";
+            color: var(--accent-gold);
+            font-weight: bold;
+            font-size: 1.2rem;
+            position: absolute;
+            left: 0;
+            top: -2px;
+        }
+
+        .strategy-box {
+            background-color: rgba(118, 137, 114, 0.05);
+            border-left: 3px solid var(--accent-matcha);
+            padding: 1.2rem;
+            margin-top: 1.5rem;
+            border-radius: 0 8px 8px 0;
+            font-size: 0.95rem;
+            color: var(--accent-nude);
+        }
+
+        .strategy-box strong {
+            color: #fff;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 2rem;
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 1.2rem;
+            text-align: left;
+        }
+
+        th {
+            background-color: rgba(204, 164, 59, 0.15);
+            color: #fff;
+            font-weight: 600;
+            border-bottom: 2px solid var(--accent-gold);
+        }
+
+        td {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            color: #d1d5db;
+        }
+
+        tr:nth-child(even) {
+            background-color: rgba(255, 255, 255, 0.01);
+        }
+
+        .kpi-container {
+            display: table;
+            width: 100%;
+            margin-top: 1.5rem;
+            text-align: center;
+        }
+
+        .kpi-box {
+            display: table-cell;
+            width: 25%;
+            background: rgba(255,255,255,0.02);
+            padding: 1.5rem 1rem;
+            border: 1px solid rgba(255,255,255,0.03);
+        }
+
+        .kpi-value {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--accent-gold);
+            margin-bottom: 0.2rem;
+        }
+
+        .kpi-label {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        footer {
+            margin-top: 6rem;
+            border-top: 1px solid var(--border-color);
+            padding-top: 2rem;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <div class="header-grid">
+            <div class="header-cell header-left">
+                <span class="subtitle">Propuesta de Transformación Digital</span>
+                <h1>SAVIS SETIA</h1>
+                <p style="color: var(--text-muted); font-size: 1.1rem; margin-top: 0.5rem;">Estrategia de Vanguardia, Identidad y Crecimiento de Marca</p>
+            </div>
+            <div class="header-cell header-right">
+                <div class="client-card">
+                    <p><strong>Preparado para:</strong> Sushimon Alicante</p>
+                    <p><strong>Agencia:</strong> Savis Setia</p>
+                    <p><strong>Fecha:</strong> Julio, 2026</p>
+                    <p><strong>Ámbito:</strong> Nacional e Internacional</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION 1 -->
+    <h2 class="section-title">1. Identidad Visual y Arquitectura de Marca Premium</h2>
+    
+    <div class="grid-layout">
+        <div class="grid-col">
+            <h3><span class="badge">01</span> Diseño de Logomotion</h3>
+            <p>Creación de una animación de logotipo de alta gama para introducciones de video, campañas publicitarias y presencia digital fluida.</p>
+            
+            <h3 style="margin-top: 1.5rem;"><span class="badge">02</span> Brandbook y Sistema Visual</h3>
+            <p>Desarrollo y estructuración completa del manual de identidad corporativa, incluyendo tipografías exclusivas, paletas cromáticas avanzadas y pautas conceptuales.</p>
+        </div>
+        <div class="grid-col">
+            <h3><span class="badge">03</span> Restauración Digital Estética</h3>
+            <p>Renovación integral de la presencia de la marca en ecosistemas digitales y redes sociales (diseño de portadas armónicas, iconos para historias destacadas y coherencia visual absoluta).</p>
+            
+            <h3 style="margin-top: 1.5rem;"><span class="badge">04</span> Papelería y Ecosistema Físico</h3>
+            <p>Diseño y ejecución técnica de tarjetas de visita, papel membretado y elementos esenciales del set corporativo de alta calidad.</p>
+        </div>
+    </div>
+
+    <div class="full-width-card">
+        <div class="strategy-box">
+            <strong>Enfoque Estratégico aplicado a Sushimon:</strong><br>
+            Los restaurantes de sushi más exitosos del mundo (como las cadenas icónicas Nobu o marcas boutique en Europa) se basan en un <em>minimalismo cálido</em>. Proponemos ir más allá de la clásica combinación rojo/negro. Utilizaremos tonalidades <strong>Nude</strong>, verde mate <strong>(Matcha)</strong> o azul oceánico para evocar la frescura absoluta del pescado. En España, el diseño debe respirar <strong>Lifestyle</strong>, no mera publicidad agresiva. El Logomotion será ultracorto (menos de 3 segundos), enfocado en detalles sensoriales como el sonido preciso de un corte o la caída suave de una pieza.
+        </div>
+    </div>
+
+    <!-- SECTION 2 -->
+    <h2 class="section-title">2. Ingeniería Web y Posicionamiento SEO Local</h2>
+    
+    <div class="grid-layout">
+        <div class="grid-col">
+            <h3><span class="badge">05</span> Registro en Redes de Referencia</h3>
+            <p>Inserción estratégica de la marca en las plataformas de recomendación y directorios gastronómicos locales y nacionales más influyentes de Alicante y España.</p>
+            
+            <h3 style="margin-top: 1.5rem;"><span class="badge">06</span> Desarrollo y Rediseño Web</h3>
+            <p>Creación o reconstrucción estructural de la plataforma web, aplicando cambios estéticos profundos adaptados al color corporativo, tipografías y mapas interactivos.</p>
+        </div>
+        <div class="grid-col">
+            <h3><span class="badge">07</span> Optimización de Contenido (SEO)</h3>
+            <p>Redacción y publicación mensual de 10 artículos optimizados estructuralmente para motores de búsqueda, con alta densidad semántica.</p>
+            
+            <h3 style="margin-top: 1.5rem;"><span class="badge">08</span> Soporte Técnico y Optimización</h3>
+            <p>Mantenimiento mensual, instalación de plugins avanzados, licencias originales y optimización constante de la velocidad de carga de la web.</p>
+        </div>
+    </div>
+
+    <div class="full-width-card">
+        <div class="strategy-box">
+            <strong>Enfoque Estratégico aplicado a Sushimon:</strong><br>
+            En Alicante, las búsquedas locales impulsadas por el turismo son masivas. La prioridad absoluta será el <strong>SEO Local</strong> mediante Google Maps (Google Business Profile), junto con perfiles impecables en <strong>TripAdvisor y TheFork</strong> (líderes en reservas en España). La web se estructurará bajo la filosofía <strong>Mobile-First</strong>, dado que los turistas toman decisiones de reserva directamente en la calle. El botón de <em>"Reserva de Mesa"</em> y la <em>"Carta del Menú"</em> estarán a un solo clic en la pantalla de inicio. Los artículos SEO se enfocarán en términos de alta conversión: <em>"Best Sushi in Alicante"</em>, <em>"Japanese food near Postiguet Beach"</em> o <em>"Romantic dinner in Alicante"</em>.
+        </div>
+    </div>
+
+    <!-- SECTION 3 -->
+    <h2 class="section-title">3. Producción Audiovisual y Redes Sociales Sincronizadas</h2>
+    
+    <div class="grid-layout">
+        <div class="grid-col">
+            <h3><span class="badge">09</span> Producción Audiovisual Mensual</h3>
+            <p>Sesiones mensuales de fotografía profesional y rodaje de video cinematográfico en las instalaciones del negocio para capturar la esencia del servicio.</p>
+            
+            <h3 style="margin-top: 1.5rem;"><span class="badge">10</span> Creación de Contenido Corto</h3>
+            <p>Producción de 15 piezas de video optimizadas mensualmente para Instagram Reels, TikTok y formatos virales de alta retención.</p>
+        </div>
+        <div class="grid-col">
+            <h3><span class="badge">11</span> Historias de Alta Frecuencia</h3>
+            <p>Diseño y conceptualización de 100 Stories mensuales en Instagram para mantener la marca activa y relevante día a día.</p>
+            
+            <h3 style="margin-top: 1.5rem;"><span class="badge">12</span> Gestión y Administración Completa</h3>
+            <p>Administración de comunidades (Community Management), publicación óptima y entrega mensual de informes métricos detallados de Instagram, TikTok y Web.</p>
+        </div>
+    </div>
+
+    <div class="full-width-card">
+        <div class="strategy-box">
+            <strong>Enfoque Estratégico aplicado a Sushimon:</strong><br>
+            Este bloque es el corazón latente de la colaboración. El algoritmo actual premia la <strong>autenticidad</strong>. Implementaremos <strong>Reels Sensoriales (ASMR)</strong>: el sonido nítido de la preparación del sushi, el vertido preciso de la salsa de soja o el vapor del té verde. Crearemos contenido educativo de alto engagement (ej. <em>"¿Cómo comer sushi con palillos como un profesional?"</em>). Para las Stories usaremos la regla de oro <strong>80/20</strong>: 80% detrás de cámaras (cocina, selección del pescado fresco de la lonja) y un 20% de promoción directa. Fomentaremos el <strong>UGC (Contenido Generado por Usuarios)</strong> con dinámicas interactivas para que los comensales etiqueten al restaurante a cambio de experiencias exclusivas.
+        </div>
+    </div>
+
+    <!-- SECTION 4 & 5 -->
+    <h2 class="section-title">4. Conversión Avanzada, Consultoría y Campañas de Alto Impacto</h2>
+    
+    <div class="grid-layout">
+        <div class="grid-col">
+            <h3><span class="badge">13</span> Consultoría Estratégica Premium</h3>
+            <p>4 horas mensuales de consultoría premium para auditoría de campañas de branding y optimización de flujos de conversión digital.</p>
+            
+            <h3 style="margin-top: 1.5rem;"><span class="badge">14</span> Campaña de Alto Impacto</h3>
+            <p>Diseño integral y ejecución de una gran campaña publicitaria de alto impacto al término del tercer mes.</p>
+        </div>
+        <div class="grid-col">
+            <h3><span class="badge">15</span> Infraestructura CRM</h3>
+            <p>Consultoría avanzada e integración técnica de un sistema CRM para la recopilación de datos y segmentación de clientes.</p>
+            
+            <h3 style="margin-top: 1.5rem;"><span class="badge">16</span> SMS Marketing</h3>
+            <p>Estructuración de canales de SMS Marketing automatizados y de alta conversión directa.</p>
+        </div>
+    </div>
+
+    <div class="full-width-card">
+        <div class="strategy-box">
+            <strong>Enfoque Estratégico aplicado a Sushimon:</strong><br>
+            <strong>CRM y SMS:</strong> En España la fidelidad a los restaurantes locales de calidad es altísima si se gestiona bien. No capturaremos solo correos; segmentaremos por fechas de cumpleaños o aniversarios para enviar ofertas altamente personalizadas. El SMS Marketing se usará quirúrgicamente para evitar el spam, basándose en la escasez: <em>"Esta noche, solo para los primeros 20 clientes, un roll exclusivo de cortesía"</em>.<br><br>
+            <strong>Consultoría y Campaña del Mes 3:</strong> En las sesiones mensuales analizaremos tendencias reales (ej: <em>"Los datos indican un aumento del 30% en pedidos vegetarianos, adaptemos la carta del próximo mes"</em>). Al tercer mes, con datos sólidos, lanzaremos la campaña de adquisición masiva <strong>"Sushi Mate"</strong>, incentivando la llegada de parejas y grupos con un modelo de entrada explosivo.
+        </div>
+    </div>
+
+    <!-- METRICS MATRIX -->
+    <h2 class="section-title">Estructura Mensual de Entregables e Impacto Estimado</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Servicio / Entregable</th>
+                <th>Volumen Mensual</th>
+                <th>Canal / Destino</th>
+                <th>KPI Clave Esperado</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Contenido Corto (Reels/TikTok)</td>
+                <td>15 Videos de Alta Fidelidad</td>
+                <td>Instagram & TikTok</td>
+                <td>Alcance Orgánico e Interacción</td>
+            </tr>
+            <tr>
+                <td>Historias Diseñadas</td>
+                <td>100 Stories Dinámicas</td>
+                <td>Instagram</td>
+                <td>Retención de Comunidad (Engagement)</td>
+            </tr>
+            <tr>
+                <td>Artículos Técnicos SEO</td>
+                <td>10 Artículos de Autoridad</td>
+                <td>Blog de la Web</td>
+                <td>Tráfico Orgánico y Autoridad de Dominio</td>
+            </tr>
+            <tr>
+                <td>Sesiones Audiovisuales</td>
+                <td>1 Cobertura Completa</td>
+                <td>Instalaciones / Menú</td>
+                <td>Banco de Contenidos Exclusivo</td>
+            </tr>
+            <tr>
+                <td>Soporte e Infraestructura</td>
+                <td>Continuo 24/7</td>
+                <td>Sitio Web / Servidor</td>
+                <td>Velocidad &lt; 2s, Cero Caídas</td>
+            </tr>
+            <tr>
+                <td>Consultoría Estratégica</td>
+                <td>4 Horas de Sesión</td>
+                <td>Presencial / Online</td>
+                <td>Alineación de Objetivos y Optimización</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="kpi-container">
+        <div class="kpi-box" style="border-radius: 12px 0 0 12px;">
+            <div class="kpi-value">+45%</div>
+            <div class="kpi-label">Visibilidad Local en 90 días</div>
+        </div>
+        <div class="kpi-box">
+            <div class="kpi-value">&lt; 1.8s</div>
+            <div class="kpi-label">Velocidad Web Móvil</div>
+        </div>
+        <div class="kpi-box">
+            <div class="kpi-value">80/20</div>
+            <div class="kpi-label">Ratio Contenido de Valor/Venta</div>
+        </div>
+        <div class="kpi-box" style="border-radius: 0 12px 12px 0;">
+            <div class="kpi-value">100%</div>
+            <div class="kpi-label">Identidad Unificada</div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Savis Setia. Todos los derechos reservados.</p>
+        <p style="font-size: 0.8rem; margin-top: 0.3rem;">Propuesta técnica y creativa confidencial diseñada exclusivamente para Sushimon Alicante.</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
